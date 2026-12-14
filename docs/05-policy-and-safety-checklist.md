@@ -45,6 +45,12 @@ A safe rule is: you can offer an activity, but you cannot prescribe treatment. Y
 
 When a resident's needs are individual, ask the care team. The activity may need to be adapted, moved, shortened, or offered one-to-one. The care plan and the licensed staff lead that decision. Your role is to implement the activity safely and report what you observe.
 
+### Activity standards and policy context
+
+Ask which external standards your facility uses and how they show up in your day-to-day policy. Common reference points include the Centers for Medicare & Medicaid Services (CMS) requirements for person-centered care and activities, the National Certification Council for Activity Professionals (NCCAP) standards, state licensure and activity-professional requirements, and the professional standards of the recreation therapists who work with your community. Your facility's own policy, care-plan process, and administrator's direction come first.
+
+This guide does not reproduce those standards, and it is not a certification course. It is a practical companion for asking better questions. When a standard and a facility policy seem to conflict, ask the policy owner and the administrator before you act. When a clinical question arises, route it to the appropriate licensed professional. When a documentation question arises, use the approved form and retention process.
+
 ## The no-medical-advice checklist
 
 Use this checklist before publishing an activity, a newsletter, a social media post, or a family communication. It is also a useful training tool for volunteers.

@@ -186,7 +186,7 @@ Warmly,
 The Activity Department
 ```
 
-This template is a starting point. Adjust the tone to your community. Always verify dates and details. Never include a resident name or health detail without the appropriate consent and policy approval.
+This template is a starting point. Adjust the tone to your community. Always verify dates and details. Never include a resident name or health detail without the appropriate consent and policy approval. Use the printable [family newsletter planner](../site/printables/family-newsletter-planner.html) to gather the confirmed dates, highlight, thank-yous, privacy checks, and approval before you write the final draft.
 
 ## Privacy and photos
 

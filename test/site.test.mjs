@@ -91,6 +91,8 @@ test('home page introduces the manual, guides, printables, and credit', async ()
   assert.match(home, /activity director/i);
   assert.match(home, /docs\/01-plan-a-month\.html/);
   assert.match(home, /printables\/monthly-calendar\.html/);
+  assert.match(home, /printables\/activity-supply-list\.html/);
+  assert.match(home, /printables\/family-newsletter-planner\.html/);
   assert.match(home, /printables\/no-medical-advice-checklist\.html/);
   assert.match(home, /Asdale Dynamics, LLC/);
   assert.match(home, /Education only/i);

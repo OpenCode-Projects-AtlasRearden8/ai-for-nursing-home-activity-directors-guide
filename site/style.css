@@ -745,6 +745,23 @@ tr:last-child td {
   font-size: 0.7rem;
 }
 
+.supply-list {
+  font-size: 0.68rem;
+}
+
+.supply-list th,
+.supply-list td {
+  padding: 0.25rem 0.3rem;
+}
+
+.supply-list th:nth-child(1) {
+  width: 15%;
+}
+
+.supply-list th:nth-child(2) {
+  width: 22%;
+}
+
 .budget-summary {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));

@@ -68,6 +68,15 @@
     border-color: #555 !important;
   }
 
+  .supply-list {
+    font-size: 7.2pt;
+  }
+
+  .supply-list th,
+  .supply-list td {
+    padding: 0.12in 0.06in;
+  }
+
   .calendar th,
   .weekly-grid th,
   .budget-table th {

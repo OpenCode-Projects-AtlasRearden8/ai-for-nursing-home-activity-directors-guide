@@ -85,6 +85,32 @@ test('README has a Usage section with working copy-paste commands and credit', a
   assert.match(readme, /not medical advice/i);
 });
 
+test('README links to every guide and printable resource', async () => {
+  const readme = await read('README.md');
+  const guideEntries = await readdir(docsDir, { withFileTypes: true });
+  const guides = guideEntries
+    .filter((entry) => entry.isFile() && entry.name.endsWith('.md'))
+    .map((entry) => entry.name)
+    .sort();
+  for (const guide of guides) {
+    assert.ok(readme.includes(`docs/${guide}`), `README should link to docs/${guide}`);
+  }
+  const printables = [
+    'monthly-calendar',
+    'weekly-rhythm',
+    'supply-budget-worksheet',
+    'activity-supply-list',
+    'family-newsletter-planner',
+    'no-medical-advice-checklist'
+  ];
+  for (const printable of printables) {
+    assert.ok(
+      readme.includes(`site/printables/${printable}.html`),
+      `README should link to site/printables/${printable}.html`
+    );
+  }
+});
+
 test('at least four guides are substantive, with 3000 or more words each', async () => {
   const entries = await readdir(docsDir, { withFileTypes: true });
   const guides = entries
@@ -121,6 +147,8 @@ test('printable pages exist and contain the expected planning tools', async () =
     ['site/printables/monthly-calendar.html', 'calendar'],
     ['site/printables/weekly-rhythm.html', 'weekly-grid'],
     ['site/printables/supply-budget-worksheet.html', 'budget-table'],
+    ['site/printables/activity-supply-list.html', 'supply-list'],
+    ['site/printables/family-newsletter-planner.html', 'newsletter-planner'],
     ['site/printables/no-medical-advice-checklist.html', 'checklist']
   ];
   for (const [relative, marker] of printables) {
@@ -150,6 +178,20 @@ test('published content has no unfinished markers', async () => {
     for (const marker of markers) {
       assert.doesNotMatch(text, marker, `unfinished marker in ${path.relative(root, file)}`);
     }
+  }
+});
+
+test('published content contains no personal email addresses or phone numbers', async () => {
+  const files = [path.join(root, 'README.md'), path.join(root, 'idea.md')];
+  if (await exists(path.join(root, 'STATUS.md'))) files.push(path.join(root, 'STATUS.md'));
+  files.push(...(await walk(docsDir)));
+  files.push(...(await walk(siteDir)));
+  const email = /[A-Z0-9._%+-]+@[A-Z0-9.-]+\.[A-Z]{2,}/i;
+  const phone = /(?:\+?1[-.\s]?)?\(?\d{3}\)?[-.\s]\d{3}[-.\s]\d{4}/;
+  for (const file of files) {
+    const text = await readFile(file, 'utf8');
+    assert.doesNotMatch(text, email, `email-like text in ${path.relative(root, file)}`);
+    assert.doesNotMatch(text, phone, `phone-like text in ${path.relative(root, file)}`);
   }
 });
 

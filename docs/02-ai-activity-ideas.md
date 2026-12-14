@@ -18,7 +18,7 @@ AI is not a source of clinical truth. It may produce statements that sound medic
 
 The simplest privacy rule is also the most important: do not put resident information into a public AI tool. That includes names, initials, room numbers, dates of birth, diagnoses, medications, care-plan details, behavioral notes, family contact information, staff schedules, photos, voice recordings, and anything else that could identify a person.
 
-You can still get useful help. Describe the group in general terms. "A group of 12 older adults with mixed mobility and hearing abilities" is useful. "Ms. Jones in room 14 has dementia and a fall risk" is not. "A small group that prefers quiet activities" is useful. "The memory care neighborhood on the second floor" is not.
+You can still get useful help. Describe the group in general terms. "A group of 12 older adults with mixed mobility and hearing abilities" is useful. "A named resident with a specific room number and diagnosis" is not. "A small group that prefers quiet activities" is useful. "The memory care neighborhood on the second floor" is not.
 
 This rule is not only about technology. It is about dignity. A resident's story is not raw material for a chatbot. Use generic descriptions, then apply your own knowledge and the care plan. If you need to discuss an individual, use the facility's approved communication channels and the appropriate team, not a public AI tool.
 
@@ -213,7 +213,7 @@ A good workflow:
 7. Have the appropriate person review it before it goes out.
 8. Add the facility's approved contact information and privacy reminder.
 
-Do not ask AI to invent a resident story. Do not ask it to write a tribute to a real person without consent. Do not use it to translate sensitive information without a human review. Do not include photos of residents unless you have the required consent and policy approval.
+Do not ask AI to invent a resident story. Do not ask it to write a tribute to a real person without consent. Do not use it to translate sensitive information without a human review. Do not include photos of residents unless you have the required consent and policy approval. The printable [family newsletter planner](../site/printables/family-newsletter-planner.html) gives you a place to gather the verified facts before any drafting begins.
 
 ## AI for budgets
 

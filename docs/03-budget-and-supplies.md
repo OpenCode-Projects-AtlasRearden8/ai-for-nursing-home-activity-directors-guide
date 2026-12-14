@@ -66,7 +66,7 @@ The calendar is the source of truth. For every activity, create a supply line. A
 
 Do this before you shop, not after. The act of writing the quantity exposes optimistic assumptions. "Paint for pumpkin painting" becomes "12 small pumpkins, 4 bottles of washable paint, 12 foam brushes, 2 packs of wipes, 1 tablecloth." Now you can see the real cost.
 
-Use the [supply budget worksheet](../site/printables/supply-budget-worksheet.html) for the paper version. If you use a spreadsheet, keep the same fields. The format matters less than the habit of writing the quantity and the cost beside every activity.
+Use the [activity supply list](../site/printables/activity-supply-list.html) for the item-by-item shopping page and the [supply budget worksheet](../site/printables/supply-budget-worksheet.html) for the budget summary. If you use a spreadsheet, keep the same fields. The format matters less than the habit of writing the quantity and the cost beside every activity.
 
 ## Unit cost and yield
 

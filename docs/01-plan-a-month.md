@@ -262,7 +262,7 @@ For each activity, write:
 
 Then sort the list by store or by activity. Sorting by store reduces trips. Sorting by activity makes packing easier. Many directors do both: a master shopping list for the week and a per-activity bin label for the day.
 
-Use the [supply budget worksheet](../site/printables/supply-budget-worksheet.html) to keep the numbers in one place. The worksheet is printable, and it is designed to be filled out by hand. A digital spreadsheet works too, but the paper version is useful when you are standing in a store or sitting with a volunteer.
+Use the [activity supply list](../site/printables/activity-supply-list.html) to capture the item-by-item shopping plan, and the [supply budget worksheet](../site/printables/supply-budget-worksheet.html) to keep the numbers in one place. Both are printable and designed to be filled out by hand. A digital spreadsheet works too, but the paper version is useful when you are standing in a store or sitting with a volunteer.
 
 ## Share the plan without overpromising
 
