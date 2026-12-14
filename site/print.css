@@ -1,0 +1,104 @@
+@page {
+  margin: 0.55in;
+}
+
+@media print {
+  :root {
+    --ink: #000;
+    --muted: #222;
+    --line: #777;
+  }
+
+  html,
+  body {
+    background: #fff !important;
+    color: #000 !important;
+    font-size: 10.5pt;
+  }
+
+  .no-print,
+  .site-header,
+  .site-footer,
+  .skip-link,
+  .back-link,
+  .screen-only {
+    display: none !important;
+  }
+
+  .print-sheet {
+    width: 100% !important;
+    max-width: none !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    border: 0 !important;
+    border-radius: 0 !important;
+    box-shadow: none !important;
+    background: #fff !important;
+  }
+
+  .print-sheet h1 {
+    font-size: 22pt;
+  }
+
+  .print-sheet .subtitle {
+    color: #222 !important;
+    font-size: 9.5pt;
+  }
+
+  a {
+    color: #000 !important;
+    text-decoration: none !important;
+  }
+
+  h1,
+  h2,
+  h3 {
+    break-after: avoid;
+  }
+
+  table,
+  .prompt-box,
+  .script-box,
+  .budget-summary div {
+    break-inside: avoid;
+  }
+
+  .calendar th,
+  .calendar td {
+    border-color: #555 !important;
+  }
+
+  .calendar th,
+  .weekly-grid th,
+  .budget-table th {
+    background: #eee !important;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  .calendar td {
+    height: 0.95in;
+  }
+
+  .page-break {
+    break-before: page;
+  }
+
+  .prompt-grid,
+  .two-col {
+    gap: 0.12in;
+  }
+
+  .prompt-box {
+    border-color: #777 !important;
+  }
+
+  .checklist li::before {
+    border-color: #000 !important;
+  }
+
+  .script-box {
+    border-left-color: #000 !important;
+    background: #f4f4f4 !important;
+  }
+}
